@@ -1,0 +1,9 @@
+name: CartFix
+version: '1.4'
+
+main: ru.moron.cartfix.CartFix
+api-version: '1.21.11'
+load: POSTWORLD
+commands:
+  cartfix:
+    description: вагонетки...
